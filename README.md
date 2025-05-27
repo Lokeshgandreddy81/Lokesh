@@ -37,9 +37,8 @@ I update this repo regularly with:
 
 ## 📫 Connect with Me
 
-- LinkedIn: [Your LinkedIn URL]  
-- Twitter: [Your Twitter Handle] (optional)  
-- Email: [Your Email] (optional)
+- LinkedIn: www.linkedin.com/in/lokeshh-hhh    
+- Email: lokeshgandreddy81@gmail.com
 
 ---
 
