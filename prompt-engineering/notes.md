@@ -23,7 +23,7 @@
 ### 4. Model Parameters (temparature , top-p , max tokens , stop sequences)
 - Model parameters usually controls length ,format and randomness
   1.temparature - 0  , 0.7 , 1.0+
-  2.token-p - 0.7 , 0.5 ,1.0
+  2.token-p - 0.9 , 0.5 ,1.0
   3.stopping sequence - " /n/n  ,  --- "
 
 ### 5. Prompt-Response Lifecycle
@@ -32,22 +32,182 @@
 ## II. Prompt Types
 
 ### 6. Zero-shot Prompting
--
+-  Zero-shot prompting gives the model a task without any examples, relying on its general training to respond correctly.
+Best for simple, common tasks where instructions are clear and model knowledge is strong.
+<Action Verb> + <Task Description> + <Input> [+ <Output Format Hint>] [+ <Constraints>]
+ <ver><task><input><output format><constriants>
 
 ### 7. One-shot Prompting
--
+-Example:  
+Input: <Sample Input>  
+Output: <Sample Output>
+
+Now, <Task Description> + <New Input>
 
 ### 8. Few-shot Prompting
--
+-Example 1:  
+Input: <Sample Input 1>  
+Output: <Sample Output 1>
+
+Example 2:  
+Input: <Sample Input 2>  
+Output: <Sample Output 2>
+
+Now, <Task Description> + <New Input>
+
 
 ### 9. Chain-of-Thought Prompting
--
+- <Task Instruction> + <Input>  
+Let's think step by step.
+       | Prompt Type      | Examples | Reasoning? | Use For                           | Formula Pattern                           |
+| ---------------- | -------- | ---------- | --------------------------------- | ----------------------------------------- |
+| Zero-Shot        | ❌        | ❌          | Simple tasks                      | Verb + Task + Input                       |
+| One-Shot         | ✅ 1      | ❌          | Medium complexity                 | One Example + Task + New Input            |
+| Few-Shot         | ✅✅ Few   | ❌          | Complex/creative tasks            | Few Examples + Task + New Input           |
+| Chain-of-Thought | ✅/❌      | ✅          | Reasoning, logic, problem-solving | Task + Input + "Let's think step by step" |
+     
+
+     | Use Case             | Example Prompt                                                                                      |
+| -------------------- | --------------------------------------------------------------------------------------------------- |
+| 🧩 **Explain Logic** | "Explain how this binary search code works. Let's think step by step."                              |
+| 🐞 **Debug**         | "Fix the error in this Python code. Let's go through it step by step."                              |
+| 🧠 **Plan a Script** | "I want to write a script that scrapes a website and stores it in a CSV. Let's think step by step." |
+| 🔄 **Refactor**      | "Refactor this code to make it more efficient. Let's think step by step."                           |
+
 
 ### 10. Self-consistency Prompting
--
+- Excellent — now you're getting into **advanced prompting techniques**. Let's break down **Self-Consistency Prompting**, especially useful when combined with **Chain-of-Thought reasoning**.
+
+---
+
+## 🧠 What is Self-Consistency Prompting?
+
+**Self-Consistency Prompting** is an *inference-time* technique where:
+
+> Instead of generating just one answer, the model generates **multiple reasoning paths** using **Chain-of-Thought prompting**, and selects the **most consistent answer** across those paths.
+
+---
+
+## 🔄 Why Use It?
+
+It increases accuracy on complex reasoning tasks like:
+
+* Math word problems
+* Logic puzzles
+* Multi-step programming questions
+
+> Instead of trusting the first response, it chooses the **most frequent final answer** from multiple diverse reasoning chains.
+
+---
+
+## 🛠 How It Works
+
+| Step | Action                                                                         |
+| ---- | ------------------------------------------------------------------------------ |
+| 1    | Prompt the model using **Chain-of-Thought** format                             |
+| 2    | Sample the model multiple times (e.g. 5–20 outputs)                            |
+| 3    | Collect all **final answers**                                                  |
+| 4    | Choose the **most frequent** or **majority** answer → this is the final output |
+
+> This works well when the model uses randomness (like temperature > 0) to explore multiple reasoning paths.
+
+---
+
+## 🧩 Formula (Self-Consistency Prompting):
+
+You reuse a **CoT-style prompt**, like:
+
+```
+<Task Description>  
+<Input>  
+Let's think step by step.
+```
+
+But at inference time, you:
+
+* **Sample multiple times**
+* **Aggregate answers**
+* **Pick the most frequent one**
+
+---
+
+## 📌 Example: Self-Consistency in Math
+
+### 🔹Prompt:
+
+```
+If a train travels 60 km in 2 hours, how fast is it going?  
+Let's think step by step.
+```
+
+### 🔁 You sample 5 outputs:
+
+1. 60 / 2 = **30 km/h**
+2. 60 ÷ 2 = **30 km/h**
+3. Speed = distance/time = 60/2 = **30 km/h**
+4. 60 km in 2 hours → speed = **30 km/h**
+5. Miscalculated → 120 km/h ❌
+
+---
+
+### ✅ Majority Answer:
+
+**30 km/h** → most consistent answer → return this.
+
+---
+
+## ✅ Summary Table
+
+| Feature            | Self-Consistency Prompting                        |
+| ------------------ | ------------------------------------------------- |
+| Based On           | Chain-of-Thought Prompting                        |
+| Key Difference     | Multiple sampled outputs instead of one           |
+| Selection Strategy | Most consistent (frequent) final answer           |
+| When to Use        | Math, logic, reasoning, programming flow problems |
+| Boosts Accuracy    | ✅ Often significantly                             |
+
+---    Prompt:  
+<Task>  
+<Input>  
+Let's think step by step.
+
+Generate N outputs with sampling (temperature > 0).
+
+Extract final answers from each output.
+
+Return the answer that appears most frequently.
+   Simple analogy:
+CoT: You ask one expert to explain their thinking before giving the answer.
+Self-Consistency: You ask many experts to explain their thinking, then pick the answer most experts agree on.
+
 
 ### 11. Tree of Thoughts Prompting
--
+Tree of Thoughts (ToT) is an advanced reasoning technique where the model explores multiple possible “thought” branches (intermediate reasoning steps) in a tree-like structure rather than a single chain.
+-    🌳 Tree of Thoughts Formula
+
+Define Initial State / Problem
+Generate Multiple Candidate Thoughts (Options) from Current State
+For Each Candidate Thought:
+Apply the thought → generate a new state
+Evaluate the new state (score, progress, validity)
+Select Promising Candidates (Prune less promising branches)
+Repeat Steps 2-4 Recursively Until:
+Goal state is reached, OR
+Maximum depth/steps exceeded
+Return the Best Final State / Solution Found
+
+    <Task Description>
+
+Current state: <state description>
+
+Generate multiple possible next steps/thoughts.
+
+Evaluate each step and choose the best path.
+
+Repeat until goal is reached.
+
+Return the final answer and reasoning path.
+
 
 ### 12. Role-based Prompting
 -
