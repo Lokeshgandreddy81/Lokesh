@@ -210,17 +210,89 @@ Return the final answer and reasoning path.
 
 
 ### 12. Role-based Prompting
+     Role-Based Prompting means telling the model what role to take before asking it to do a task.
+
+Just like humans behave differently based on their role (teacher, coach, doctor), a language model adjusts its tone, expertise, and style based on the role you assign.
+     Act as a <ROLE>. Your task is to <TASK>. 
+     <Input or Context>
+     🧠 🧩 Prompt Engineering Cheat Code
+
+🔖 Prompt Template
+   🎭 Role:
+Act as a [ROLE] — e.g., teacher, expert coder, career coach, etc.
+
+🎯 Task:
+Your task is to [DO SOMETHING SPECIFIC] — e.g., explain, debug, summarize, translate, etc.
+
+🧠 Reasoning (Optional CoT):
+Let’s think step by step.
+
+🧪 Examples (Optional Few-Shot):
+Input: [Example Input 1]  
+Output: [Example Output 1]  
+...  
+Now, Input: [Your Real Task]
+
+🔁 Exploration (Optional Self-Consistency or ToT):
+Generate multiple possible thoughts/solutions before answering.  
+Choose the most consistent or optimal path.
+
 -
 
 ### 13. Persona Prompts
--
+-  
+Persona prompting means giving the AI a distinct personality, attitude, background, or speaking style — like talking to a specific character.
+
+It's similar to Role-Based Prompting, but goes deeper into personality, emotions, quirks, or values, not just professional roles.
+     
+     You are a <persona description>. You always <personality traits or behavior>. 
+     <Now ask the task or question>.
+
+     ✅ Examples
+
+1. Friendly Mentor
+Prompt:
+
+You are a warm and encouraging mentor who speaks in a calm and uplifting tone. You always try to simplify difficult ideas.
+Explain recursion to a beginner in a comforting and supportive way.
+   
+
+    Combine Persona + Role + Format
+
+   You are a <persona> who acts as a <role>. You always <describe personality, tone, or behavior>. 
+Your task is to <describe the task clearly>. 
+Respond in <desired format/output structure>.
+
+
 
 ### 14. Instruction Tuning vs Prompting
--
+-       🔑 Summary (2-Liner for Notes)
+
+       Prompting is how you instruct the model during use;
+       Instruction tuning is how the model was trained to understand and follow those instructions.
 
 ## III. Prompt Design Techniques
 
 ### 15. Clear & Concise Language
+    
+     ✅ Tips for Writing Clear Prompts
+
+Use strong verbs:
+Avoid vague words like “tell” or “explain” — instead, use “summarize,” “rewrite,” “generate,” “list,” “translate.”
+Be specific about the task:
+Mention what the model should do and how (style, tone, format).
+Give examples (if needed):
+Especially when clarity is critical (few-shot prompting).
+Avoid ambiguity:
+Instead of "make it better," say "rewrite for clarity and professional tone."
+Use formatting:
+Lists, bullet points, numbered steps — help guide structure.
+
+
+       🎯 2-Line Summary for Notes
+
+Use action-based, specific, and structured instructions.
+Avoid vague language — say what to do, how to do it, and in what format.
 -
 
 ### 16. Context Inclusion
