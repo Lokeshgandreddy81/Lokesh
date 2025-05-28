@@ -3,19 +3,31 @@
 ## I. Foundations
 
 ### 1. What is Prompt Engineering?
-- 
+-      Prompt Engineering is a practice to design clear and effective instructions (prompts) to guide the LLM 's towards specific and high quality outputs.It's is a high leverage skill where better prompt = better results across tasks like codig ,data extraction , writin , summarizing and more .
 
 ### 2. How LLMs Work (Transformer Intuition)
-- 
+-     LLM 's work using Transformer architecture.First it processes the text which we gave as an input then by attending relationships between the words by self attention layer . It predicts the next word based on patterns which was trained by massive datasets enabling itself understanding it and then generate human like text .
+     Transformer Architecture is developed in 2017  by Vaswani et al . which refers " Attention is all you need " .Which revolutzed natural language processing .
+     Consists of layers 
+     1.Embedded Layers - Converts text to vectores (numerical form) 
+     2.Self -Attention - It makes each word Focuses on other word and decide which is most important for understanding.
+     3.Positional Encoding - Adds information to make the words in to order .
+     4.Feed Forward networks - It add small neural netword to vectors and understand the patterns
+     5.Layer Normalization & Residuals - Layer : It make output standardized,2: residuals : Makes the shortcut (actual Process) 
+     6.Stack Layers : It make and undergo deeper layer for deeper understanding .Learn-understand -Reason 
 
 ### 3. Anatomy of a Prompt
--
+-    A prompt is a structured instruction to LLM which contains - insturction  , context , input data , output format , examples (optional) .
+      a clear structure gives accurate , relevant and consistent responses.
 
-### 4. Model Parameters
--
+### 4. Model Parameters (temparature , top-p , max tokens , stop sequences)
+- Model parameters usually controls length ,format and randomness
+  1.temparature - 0  , 0.7 , 1.0+
+  2.token-p - 0.7 , 0.5 ,1.0
+  3.stopping sequence - " /n/n  ,  --- "
 
 ### 5. Prompt-Response Lifecycle
--
+-  processing the prompt > Tokenization > Model predicts token by token > Stopping condition > output return.
 
 ## II. Prompt Types
 
