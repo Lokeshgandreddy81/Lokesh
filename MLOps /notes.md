@@ -74,17 +74,4 @@ XII. Projects and Portfolio
 4. Contributing to Open-Source MLOps
 5. Participating in AI/ML Competitions
 
-This structure reflects the main principles and components of MLOps, including automation, CI/CD, monitoring, governance, and collaboration123. Each section is designed to guide both understanding and practical application, aligning with industry best practices and current trends.
-Citations:
-1. https://ml-ops.org/content/mlops-principles
-2. https://www.ibm.com/think/topics/mlops
-3. https://www.linkedin.com/pulse/components-mlops-sanjay-kumar-mba-ms-phd-sttdc
-4. https://hatchworks.com/blog/gen-ai/mlops-what-you-need-to-know/
-5. https://arxiv.org/pdf/2205.02302.pdf
-6. https://www.infracloud.io/blogs/introduction-to-mlops/
-7. https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning
-8. https://gcloud.devoteam.com/ebook/the-machine-learning-on-google-cloud-workbook/the-basics-of-mlops/
-9. https://fullstackdeeplearning.com/spring2021/lecture-6/
-10. https://www.datacamp.com/tracks/mlops-fundamentals
 
-Answer from Perplexity: pplx.ai/share
