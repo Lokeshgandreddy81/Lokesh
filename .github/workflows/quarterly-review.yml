@@ -1,0 +1,27 @@
+name: "Quarterly Review Reminder"
+
+on:
+  schedule:
+    # Runs on the 11th day of Jan, Apr, Jul, Oct at 09:00 UTC
+    - cron: '0 9 11 */3 *'
+
+jobs:
+  create_issue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create quarterly review issue
+        uses: peter-evans/create-issue@v5
+        with:
+          title: "Quarterly Review — {{DATE}}"
+          body: |
+            ## Quarterly Review (Automated Reminder)
+            This issue was created by the quarterly review workflow. Follow the ritual in `templates/quarterly-ritual-template.md` and update `QUARTERLY_EVOLUTION_REPORT_2025-Q1.md` when complete.
+
+            **Steps**:
+            1. Run the freshness sweep and update `Freshness Status` for artifacts.
+            2. Update learning outcomes where needed.
+            3. Triage content for pruning or refresh.
+            4. Close this issue with a short summary and link to PRs.
+
+          labels: |-
+            review, quarterly

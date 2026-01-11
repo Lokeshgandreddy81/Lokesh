@@ -24,6 +24,10 @@ Welcome to my **1-Year Mastery Journey** — a full-time, deep dive into:
 
 👉 **[00-getting-started/](00-getting-started/)** - Your navigation hub
 
+**Architect resources**
+
+- 📐 **[Architect's Handbook](ARCHITECTS_HANDBOOK.md)** — principles, templates, and the quarterly ritual to keep this system healthy and scalable.
+
 - [Learning Path](00-getting-started/learning-path.md) - Complete progression map
 - [Workflow Guide](00-getting-started/workflow-guide.md) - How to study effectively
 - [Quick Start](00-getting-started/README.md) - Overview and starting points

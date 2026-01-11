@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mastery Journey//Quarterly Review//EN
+BEGIN:VEVENT
+UID:quarterly-review-20250411@mastery-journey
+DTSTAMP:20250101T090000Z
+DTSTART:20250411T090000Z
+SUMMARY:Quarterly Review — Mastery Journey
+DESCRIPTION:Quarterly ritual: run freshness sweep, update learning outcomes, and create follow-up PRs.
+RRULE:FREQ=MONTHLY;INTERVAL=3
+END:VEVENT
+END:VCALENDAR
