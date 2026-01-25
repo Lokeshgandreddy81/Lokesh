@@ -1,5 +1,5 @@
+This file has been deleted as it has been merged into notes.md.
 # DSA Learning Checklist
-
 ## Core Fundamentals Checklist
 
 ### Complexity Analysis

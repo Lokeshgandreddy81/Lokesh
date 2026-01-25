@@ -1,5 +1,5 @@
+This file has been deleted as it has been merged into notes.md.
 # The Complete DSA Textbook: Mastery Through Pattern Recognition
-
 ## Part 1: Foundations
 
 ### Chapter 1: Time & Space Complexity Analysis

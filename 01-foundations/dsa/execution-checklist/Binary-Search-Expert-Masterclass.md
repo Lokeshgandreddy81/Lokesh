@@ -1,5 +1,4 @@
 # BINARY SEARCH EXPERT MASTERCLASS
-
 Complete Deep-Dive with Advanced Patterns & LeetCode Problems
 
 # TABLE OF CONTENTS

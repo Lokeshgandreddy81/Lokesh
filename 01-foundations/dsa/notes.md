@@ -3,555 +3,11 @@ Perfect, Lokesh. I’ll follow the exact **section and format structure** from y
 ---
 
 ### ✅ **UPDATED | Core Areas Covered:**
-
-Got it! Here's an enhanced summary for **Foundations** including your new points:
-
----
-
-## 1. Foundations: Must-Know Basics
-
-### Complexity
-
-* **Time Complexity:** Measures how running time grows with input size (Big O notation).
-* **Space Complexity:** Amount of memory used by an algorithm.
-* **Common Complexities:** O(1), O(log n), O(n), O(n log n), O(n²), etc.
-* **Why Important:** Helps evaluate efficiency and scalability.
-
-### Recursion
-
-* **Definition:** Function calling itself to solve smaller subproblems.
-* **Base Case:** Condition to stop recursion.
-* **Recursive Case:** Subproblem breakdown.
-* **Tail vs Head Recursion:**
-
-  * **Head Recursion:** Recursive call happens before processing.
-  * **Tail Recursion:** Recursive call is the last operation, allowing optimization (tail call optimization in some languages).
-* **Recursion Tree Visualization:**
-
-  * Draws the sequence of recursive calls as a tree.
-  * Helps analyze time complexity by counting nodes/levels.
-  * Useful for understanding divide-and-conquer algorithms (e.g., Merge Sort).
-
-### Iteration
-
-* **Definition:** Repeated execution of code using loops (for, while).
-* **Use Cases:** When recursion can be converted to iterative loops for performance gains.
-* **Comparisons:** Recursion often easier for divide-and-conquer, iteration better for linear traversals.
-
----
-
-### Visual Tip: Recursion Tree Example
-
-For a function `fib(n)`:
-
-```
-fib(4)
-├─ fib(3)
-│  ├─ fib(2)
-│  ├─ fib(1)
-├─ fib(2)
 ```
 
 Counting nodes shows exponential calls, explaining `O(2^n)` complexity.
 
 ---
-
-
-
-
-Here’s your updated **Linear Data Structures** section with the new topics added:
-
----
-
-## 2. Linear Data Structures: Essential for Building Logic
-
-### Arrays
-
-* Fixed-size or dynamic collections of elements.
-* Indexed access in O(1).
-* Useful for sorting, searching, and partitioning problems.
-
-### Dutch National Flag Problem (3-way Partitioning)
-
-* Problem: Sort an array containing three distinct values (e.g., 0,1,2).
-* Algorithm: Maintain three pointers — low, mid, high.
-* Time Complexity: O(n), In-place, single pass.
-* Application: Efficiently separate groups without extra space.
-
-### Strings
-
-* Arrays of characters.
-* Manipulation: substring, concatenation, pattern matching.
-* Important algorithms: KMP, Rabin-Karp, Trie for prefix searches.
-
-### Linked Lists
-
-* Nodes connected via pointers.
-* Types: Singly, Doubly, Circular.
-* Good for dynamic insertions/deletions.
-
-### Copy List with Random Pointers
-
-* Linked list where each node has a random pointer in addition to next pointer.
-* Challenge: Create a deep copy with correct next and random pointers.
-* Approach: Using hashmap or weaving nodes in-place.
-* Importance: Tests pointer manipulation skills.
-
-### Stacks
-
-* LIFO (Last In First Out) structure.
-* Applications: Expression evaluation, backtracking, recursion simulation.
-
-### Queues
-
-* FIFO (First In First Out) structure.
-* Variants: Simple queue, circular queue, deque.
-* Applications: BFS traversal, scheduling.
-
----
-
-Here's the updated **Non-Linear Structures** section with the new advanced topics added:
-
----
-
-## 3. Non-Linear Structures: Deep Problem-Solving
-
-### Trees (All Types)
-
-* Binary Trees, Binary Search Trees, AVL Trees, Red-Black Trees, Segment Trees, etc.
-* Traversals: Preorder, Inorder, Postorder, Level Order.
-
-### Vertical & Diagonal Traversals (Tree)
-
-* **Vertical Traversal:** Nodes grouped by their vertical columns (horizontal distance from root).
-* **Diagonal Traversal:** Nodes grouped along diagonals (usually right-to-left or left-to-right).
-* Applications: Visualizing trees, complex queries on hierarchical data.
-
-### Morris Traversal (O(1) Space Tree Traversal)
-
-* Inorder tree traversal without recursion or stack.
-* Uses threaded binary tree concept to temporarily modify the tree.
-* Space complexity: O(1), Time complexity: O(n).
-* Important for memory-constrained environments.
-
-### Graphs
-
-* Represented as adjacency list or matrix.
-* Types: Directed, Undirected, Weighted, Unweighted.
-* Algorithms: DFS, BFS, Dijkstra, Bellman-Ford, Floyd-Warshall.
-
-### Bridges and Articulation Points (Graph - Tarjan’s Algorithm)
-
-* **Bridges:** Edges that, if removed, increase number of connected components.
-* **Articulation Points:** Nodes whose removal increases number of connected components.
-* **Tarjan’s Algorithm:** Uses DFS and low-link values to find them in O(V+E).
-* Applications: Network reliability, critical infrastructure analysis.
-
-### Tries
-
-* Prefix trees for efficient string searches.
-* Used in autocomplete, dictionary implementations.
-
-### AutoComplete System (Trie)
-
-* Construct a trie for a set of words.
-* Given a prefix, efficiently return all words starting with that prefix.
-* Application: Search engines, text prediction.
-
-### Heaps
-
-* Complete binary trees satisfying heap property (max or min).
-* Used for priority queues, heap sort, and efficient median finding.
-
----
-
-
-Here’s the updated **Techniques & Paradigms** section including your new advanced topics:
-
----
-
-## 4. Techniques & Paradigms: Algorithmic Backbone
-
-### Core Techniques:
-
-* **Sorting:** QuickSort, MergeSort, HeapSort, Counting Sort, Radix Sort.
-* **Searching:** Binary Search, Exponential Search, Ternary Search.
-* **Backtracking:** Exploring all possible solutions by trying partial solutions and abandoning if invalid.
-* **Dynamic Programming (DP):** Breaking problems into overlapping subproblems and storing results.
-* **Greedy Algorithms:** Making locally optimal choices at each step.
-
-### 🆕 Advanced Additions:
-
-#### Meet-in-the-Middle (Advanced Problem Solving)
-
-* Technique to split a problem into two halves to reduce exponential complexity.
-* Common in subset sum, combinatorial problems where direct brute force is expensive.
-* Example: For a problem with $2^n$ subsets, split into two halves of size $n/2$, then combine results in $O(2^{n/2})$.
-
-#### Space Optimization in DP
-
-* Reducing DP memory usage by storing only necessary states.
-* Examples:
-
-  * Using rolling arrays to keep track of just the previous row/column in 2D DP.
-  * Compressing states when only a few variables depend on previous computations.
-* Important for memory efficiency in large problems.
-
-#### Dynamic Programming Patterns Recognition
-
-* Identifying common DP patterns helps in quickly formulating solutions:
-
-  * **Knapsack pattern**
-  * **Longest subsequence/subarray pattern**
-  * **Coin change pattern**
-  * **Partition and subset problems**
-  * **Grid and matrix traversal pattern**
-* Learning to recognize these saves time during problem solving.
-
----
-
-Here’s your updated **Specialized Topics** section with the new advanced concepts added:
-
----
-
-## 5. Specialized Topics: Advanced Problem-Solving Tools
-
-### Core Topics:
-
-* **Bit Manipulation:** Using bitwise operators to solve problems efficiently (e.g., checking bits, toggling, counting).
-* **Sliding Window:** Technique to solve problems involving contiguous segments efficiently.
-* **Union-Find (Disjoint Set Union):** Data structure to manage partitioning of sets, useful for connectivity and cycle detection.
-* **Segment Trees:** Data structure for range queries and updates.
-
-### 🆕 Advanced Additions:
-
-#### XOR Trie (Maximum XOR Pair Problem)
-
-* Specialized Trie structure storing bits of numbers to efficiently find the pair with maximum XOR.
-* Used in problems where you want max XOR of any two elements in an array.
-* Complexity: O(n \* log M), where M is max number bit-length.
-
-#### Difference Arrays
-
-* Array technique to perform range update queries efficiently.
-* Instead of updating every element in a range, update the difference array and reconstruct the original array when needed.
-* Great for interval updates in O(1) per update.
-
-#### Randomized Algorithms
-
-* Use randomness to simplify or speed up algorithms.
-* Examples:
-
-  * **Reservoir Sampling:** Randomly pick k samples from an unknown size stream.
-  * **Randomized Set:** Data structure supporting insert, delete, and getRandom in O(1).
-* Useful in big data or streaming scenarios where deterministic methods are costly.
-
----
-
-Here’s the updated **Math & Utility** section with your new advanced topics included:
-
----
-
-## 6. Math & Utility: Foundations for Competitive Programming & Interviews
-
-### Core Topics:
-
-* **Number Theory:** Prime numbers, GCD, LCM, factorization.
-* **Combinatorics:** Permutations, combinations, Pascal’s triangle.
-* **Modular Arithmetic:** Handling large numbers with modulo operations, modular addition, subtraction, multiplication.
-
-### 🆕 Advanced Additions:
-
-#### Modular Inverse
-
-* Used to find multiplicative inverse modulo a prime number.
-* Essential for division operations under modular arithmetic.
-* Typically computed using Extended Euclidean algorithm or Fermat’s Little Theorem.
-
-#### Euler’s Totient Function (φ(n))
-
-* Counts integers up to n that are coprime with n.
-* Used in RSA encryption and advanced modular computations.
-* Plays a key role in reducing powers modulo n (Euler’s theorem).
-
-#### Matrix Exponentiation
-
-* Technique to compute nth term of linear recurrences efficiently.
-* Reduces complexity from O(n) to O(log n) by raising transformation matrices to power.
-* Commonly used in Fibonacci, combinatorial sequence problems.
-
-#### Number Theoretic DP (NT-DP)
-
-* Combines number theory and dynamic programming.
-* Examples include counting sequences with divisibility constraints, or problems involving prime factorizations and DP states.
-* Requires understanding of prime factorization, multiplicative functions integrated with DP.
-
----
-
-Here’s your **System Design-Oriented Problems** section updated with the new advanced topics:
-
----
-
-## 7. System Design-Oriented Problems
-
-### Core Topics:
-
-* **LRU Cache:** Design and implement Least Recently Used cache using HashMap + Doubly Linked List.
-* **Median Finder:** Data structure to efficiently find median from a data stream (often using two Heaps).
-* **Randomized Set:** Insert, delete, and get random element in O(1) time using HashMap + Array/List.
-
-### 🆕 Advanced Additions:
-
-#### Auto-complete using Trie + Heap
-
-* Combine Trie data structure for prefix search with a max-heap (or priority queue) to store and retrieve top-k suggestions efficiently.
-* Useful in search engines, mobile keyboards, and any predictive text features.
-
-#### TinyURL / URL Shortener Logic
-
-* Design a URL shortening service using:
-
-  * HashMaps for storing the mapping of short URL → long URL.
-  * Base conversion (e.g., Base62) to convert incremental IDs to short alphanumeric strings.
-* Consider collision handling, scalability, and redirection performance.
-
----
-
----
-
----
-
-Here’s a clear and concise breakdown for your **Basics** section including the new additions:
-
----
-
-### 1. Basics
-
-#### Time and Space Complexity
-
-* Understand how algorithms scale with input size.
-* Time Complexity: How runtime grows.
-* Space Complexity: How memory usage grows.
-
-#### Asymptotic Notations
-
-* **Big O (O)**: Upper bound, worst-case scenario.
-* **Theta (Θ)**: Tight bound, average case.
-* **Omega (Ω)**: Lower bound, best-case scenario.
-
-#### Recursion
-
-* A function calling itself to solve smaller subproblems.
-* Base case to stop recursion.
-* Useful in divide and conquer, backtracking.
-
-#### 🆕 Tail Recursion vs Head Recursion
-
-* **Tail Recursion**: Recursive call is the last operation. Optimizable by compilers (can reuse stack frame).
-* **Head Recursion**: Recursive call happens before any processing, causing additional stack frames.
-
-#### 🆕 Recursion Tree Visuals
-
-* Draw recursion tree for problems to understand:
-
-  * How many calls are made.
-  * How work divides at each level.
-  * Total cost calculation by summing levels.
-* Helps in deriving time complexity intuitively.
-
-#### Iteration
-
-* Looping constructs (for, while).
-* Alternative to recursion for many problems.
-* Often more memory-efficient than recursion.
-
----
-
-Here’s a detailed outline for **Arrays** including your new topics:
-
----
-
-### 2. Arrays
-
-#### One-Dimensional Array
-
-* Linear collection of elements.
-* Fixed size, indexed access.
-* Common operations: traversal, search, insert, delete.
-
-#### Two-Dimensional Array
-
-* Array of arrays (matrix).
-* Row-column access.
-* Used for grids, tables, dynamic programming.
-
-#### Array Manipulation
-
-* Techniques to update or rearrange arrays.
-* In-place operations vs creating new arrays.
-
-#### Prefix Sum
-
-* Precompute cumulative sums for fast range queries.
-* Example: sum of elements between indices i and j in O(1).
-
-#### Sliding Window
-
-* Technique to handle contiguous segments efficiently.
-* Used in maximum sum subarray, substring problems.
-* Maintain a window of variable size and slide it.
-
-#### Two Pointers
-
-* Use two indices to solve problems with sorted arrays or strings.
-* Examples: Pair sum, removing duplicates, partitioning.
-
-#### Kadane’s Algorithm
-
-* Find maximum sum contiguous subarray.
-* Dynamic programming approach with O(n) time.
-
-#### 🆕 Dutch National Flag Problem
-
-* Sort array with three distinct values in a single pass.
-* Use three pointers to partition array into three groups efficiently.
-
-#### 🆕 Merge Intervals (Overlapping Intervals)
-
-* Given intervals, merge all overlapping ones.
-* Sort by start time, iterate, and merge when overlap occurs.
-
----
-
-Here’s a structured outline for **Strings**, including the new additions:
-
----
-
-### **3. Strings**
-
-#### String Basics
-
-* Immutable character arrays (in most languages).
-* Declaration, initialization, traversal.
-* Understanding ASCII/Unicode values.
-
-#### String Manipulation
-
-* Reversal, concatenation, slicing.
-* Removing/adding characters, trimming whitespace.
-* Conversion: to/from char arrays or integers.
-
-#### String Matching Algorithms
-
-* **Naive Matching**
-
-  * Compare pattern with each substring.
-  * Time complexity: O(m \* n), where m = pattern length, n = text length.
-
-* **KMP Algorithm (Knuth-Morris-Pratt)**
-
-  * Preprocesses pattern to avoid redundant comparisons.
-  * Time complexity: O(n + m).
-  * Uses LPS (Longest Prefix Suffix) array.
-
-* **Rabin-Karp Algorithm**
-
-  * Hashing-based pattern matching.
-  * Efficient for multiple pattern matching.
-  * Average case: O(n + m), worst case: O(nm).
-
-#### Anagram and Palindrome Problems
-
-* **Anagram:** Same characters, different order.
-
-  * Use character count arrays or sorted strings.
-* **Palindrome:** Same forwards and backwards.
-
-  * Two pointers, center expansion, dynamic programming.
-
-#### Pattern Matching
-
-* Finding occurrences of a pattern or regular expression.
-* Includes wildcard matching, regex, or masked patterns.
-
----
-
-### 🆕 Additions:
-
-#### 🆕 Longest Palindromic Substring
-
-* Find the longest contiguous substring that’s a palindrome.
-* Approaches:
-
-  * Expand Around Center (O(n²) time, O(1) space)
-  * Dynamic Programming (O(n²) time, O(n²) space)
-  * Manacher’s Algorithm (O(n) time)
-
-#### 🆕 String Compression
-
-* Compress a string like `"aabcccccaaa"` → `"a2b1c5a3"`.
-* Typically asked with constraints (e.g., return original if compressed isn’t shorter).
-* Focus on in-place vs new string creation.
-
----
-Here’s a detailed breakdown of the **Hashing** section, including the new additions:
-
----
-
-### **4. Hashing**
-
-#### Hash Tables (Dictionaries)
-
-* **Definition:** Key-value pair data structure.
-* Common operations: Insert, Delete, Search — O(1) average time.
-* Examples in programming languages:
-
-  * Python: `dict`
-  * Java: `HashMap`
-  * C++: `unordered_map`
-
-#### Frequency Counter
-
-* Count occurrences of elements (characters, numbers, etc.).
-* Common use cases:
-
-  * Checking for anagrams.
-  * Finding majority elements.
-  * Character frequency maps.
-
-```python
-from collections import Counter
-Counter("hello")  # {'h':1, 'e':1, 'l':2, 'o':1}
-```
-
-#### Hash Maps vs Hash Sets
-
-* **HashMap / Dictionary** stores key-value pairs.
-* **HashSet / Set** stores only unique keys.
-* HashSet is useful for constant time lookup when only presence/absence matters.
-
-#### Collision Handling
-
-* When two keys hash to the same index.
-* Techniques:
-
-  * **Chaining:** Store a list at each bucket.
-  * **Open Addressing:** Probe to find next available slot.
-
----
-
-### 🆕 Additions:
-
-#### 🆕 Longest Consecutive Sequence
-
-* **Problem:** Given an unsorted array, find the length of the longest sequence of consecutive integers.
-* **Optimal approach:** Use a `set` for O(1) lookups.
-* Time complexity: O(n)
-
-```python
-def longest_consecutive(nums):
-    num_set = set(nums)
-    longest = 0
 
     for num in num_set:
         if num - 1 not in num_set:  # start of sequence
@@ -564,45 +20,12 @@ def longest_consecutive(nums):
 ```
 
 #### 🆕 Group Anagrams
-
-* **Problem:** Group words that are anagrams of each other.
-* **Approach:** Use sorted string as a hash key.
-
-```python
-from collections import defaultdict
-
-def group_anagrams(words):
-    anagrams = defaultdict(list)
-    for word in words:
         key = ''.join(sorted(word))
         anagrams[key].append(word)
     return list(anagrams.values())
 ```
 
 ---
-
-Here’s a complete and enhanced outline of the **Searching** section with your new additions:
-
----
-
-### **5. Searching**
-
-#### 🔹 Linear Search
-
-* **Description:** Scan elements one-by-one.
-* **Time Complexity:** O(n)
-* **Use case:** Small or unsorted datasets.
-
-#### 🔹 Binary Search
-
-* **Description:** Repeatedly divide the sorted array to search for the target.
-* **Time Complexity:** O(log n)
-* **Use case:** Sorted arrays/lists.
-
-```python
-def binary_search(arr, target):
-    left, right = 0, len(arr) - 1
-    while left <= right:
         mid = (left + right) // 2
         if arr[mid] == target:
             return mid
@@ -614,35 +37,6 @@ def binary_search(arr, target):
 ```
 
 #### 🔹 Ternary Search
-
-* **Description:** Used in unimodal functions — splits array into three parts.
-* **Time Complexity:** O(log₃ n)
-* **Use case:** Optimization problems (e.g., find max value in unimodal array).
-
----
-
-### 🆕 Binary Search on Answer
-
-* **Description:** Use binary search over the **range of possible answers** (not array index).
-* **Examples:**
-
-  * Minimum number of pages allocation.
-  * Koko eating bananas.
-  * Allocate minimum max distance (e.g., aggressive cows problem).
-
----
-
-### 🆕 Meet in the Middle
-
-* **Description:** Split problem into two halves, compute all combinations for both, and merge results.
-* **Use case:** When brute force is too slow (especially with 2^N complexity).
-* **Example problem:** Subset sum where `n ≤ 40`.
-
-```python
-# Meet in the Middle – Subset Sum Example (simplified)
-def meet_in_middle(nums, target):
-    from itertools import combinations
-
     def get_sums(arr):
         sums = []
         for r in range(len(arr)+1):
@@ -662,16 +56,6 @@ def meet_in_middle(nums, target):
 ```
 
 ---
-
-### 🆕 Search in Rotated Sorted Array
-
-* **Problem:** A rotated sorted array still allows O(log n) search with adjusted binary logic.
-* **Logic:** One side is always sorted — compare target with bounds to decide which side to search.
-
-```python
-def search_rotated(arr, target):
-    left, right = 0, len(arr) - 1
-    while left <= right:
         mid = (left + right) // 2
         if arr[mid] == target:
             return mid
@@ -689,112 +73,6 @@ def search_rotated(arr, target):
 ```
 
 ---
-
-Here’s your enhanced **Sorting** section with all classical and advanced additions, explained clearly and concisely:
-
----
-
-### **6. Sorting**
-
-#### 🔹 Bubble Sort
-
-* **Idea:** Repeatedly swap adjacent elements if they’re in the wrong order.
-* **Time Complexity:** O(n²)
-* **Use case:** Educational/introductory purposes only.
-
-#### 🔹 Selection Sort
-
-* **Idea:** Repeatedly select the smallest element and put it at the beginning.
-* **Time Complexity:** O(n²)
-
-#### 🔹 Insertion Sort
-
-* **Idea:** Build the sorted array one item at a time.
-* **Time Complexity:** O(n²), but good for **nearly sorted** data.
-
----
-
-### 🔹 Merge Sort
-
-* **Divide and conquer** technique.
-* **Time Complexity:** O(n log n)
-* **Stable sort**, suitable for linked lists.
-
----
-
-### 🔹 Quick Sort
-
-* **Idea:** Pick pivot, partition array around it.
-* **Time Complexity:**
-
-  * Average: O(n log n)
-  * Worst: O(n²) (when poorly balanced)
-* **In-place**, but not stable.
-
----
-
-### 🔹 Counting Sort
-
-* **Non-comparison-based** sorting.
-* Best for **small range integers**.
-* **Time Complexity:** O(n + k), where k = range.
-
----
-
-### 🔹 Radix Sort
-
-* Sort numbers digit by digit using **Counting Sort** as a subroutine.
-* **Time Complexity:** O(nk) where k = max number of digits.
-
----
-
-### 🔹 Heap Sort
-
-* Use a **Heap (Priority Queue)** to sort.
-* **Time Complexity:** O(n log n)
-* **In-place**, not stable.
-
----
-
-### 🔹 Bucket Sort
-
-* Divide elements into buckets and sort each bucket individually (using another sort).
-* Works well when input is **uniformly distributed**.
-
----
-
-### 🔹 Tim Sort
-
-* Python's in-built sort (`sorted()` and `.sort()`).
-* Combines **Merge Sort + Insertion Sort**.
-* **Time Complexity:** O(n log n)
-* **Stable** and extremely optimized for real-world data.
-
----
-
-### 🆕 Custom Comparator Sorting
-
-* Sort complex data (like tuples, objects) by writing custom logic.
-
-```python
-# Sort by second element in a list of tuples
-arr = [(1, 3), (2, 2), (3, 1)]
-arr.sort(key=lambda x: x[1])  # [(3, 1), (2, 2), (1, 3)]
-```
-
-* Can also use `functools.cmp_to_key` for complex comparisons (like custom classes).
-
----
-
-### 🆕 Sort Colors (Dutch National Flag Problem – Leetcode 75)
-
-* Problem: Sort array of 0s, 1s, and 2s in-place.
-* Use **three pointers**: low, mid, high.
-
-```python
-def sortColors(nums):
-    low, mid, high = 0, 0, len(nums) - 1
-    while mid <= high:
         if nums[mid] == 0:
             nums[low], nums[mid] = nums[mid], nums[low]
             low += 1
@@ -807,40 +85,6 @@ def sortColors(nums):
 ```
 
 ---
-
-
-Here’s your complete and enriched **Linked List** section with all classical and advanced patterns:
-
----
-
-### **7. Linked List**
-
-#### 🔹 Singly Linked List
-
-* Nodes have a value and a reference to the next node.
-* Basic operations: insert, delete, traverse.
-
-#### 🔹 Doubly Linked List
-
-* Each node has a `prev` and `next` pointer.
-* Enables bidirectional traversal.
-* Useful for **LRU Cache**, **Deque** operations.
-
-#### 🔹 Circular Linked List
-
-* Last node points back to the head.
-* Useful for **buffered tasks** (like round-robin scheduling).
-
----
-
-### 🔹 Reverse Linked List
-
-* **Iterative Approach:**
-
-```python
-def reverseList(head):
-    prev = None
-    while head:
         next_node = head.next
         head.next = prev
         prev = head
@@ -849,42 +93,6 @@ def reverseList(head):
 ```
 
 ---
-
-### 🔹 Detect Loop (Floyd’s Cycle Detection / Tortoise & Hare)
-
-* Two pointers: slow and fast.
-* If they ever meet → cycle detected.
-* To find the **start of the loop**, reset one pointer to head and move both one step at a time.
-
----
-
-### 🔹 Merge Two Sorted Lists
-
-* Merge two sorted LLs into one.
-* Use **dummy node** approach.
-
----
-
-### 🔹 Intersection Point of Two LLs
-
-* Use two pointers, switch to the other list when reaching the end.
-* They’ll meet at the intersection or end (`None`).
-
----
-
-### 🆕 Copy List with Random Pointers
-
-* Each node has an extra `random` pointer to any node or `None`.
-* Three steps:
-
-  1. Clone nodes & insert in between original nodes.
-  2. Set `random` pointers.
-  3. Separate the cloned list.
-
-```python
-def copyRandomList(head):
-    if not head:
-        return None
 
     # Step 1: Clone nodes
     curr = head
@@ -915,27 +123,6 @@ def copyRandomList(head):
 ```
 
 ---
-
-### 🆕 Reorder Linked List
-
-* Given `1 → 2 → 3 → 4 → 5`, reorder to `1 → 5 → 2 → 4 → 3`.
-* Steps:
-
-  1. Find middle.
-  2. Reverse second half.
-  3. Merge two halves.
-
----
-
-### 🆕 Add Two Numbers (as Linked List)
-
-* Input: Two LLs where digits are stored in **reverse** order.
-* Add digit-by-digit using a dummy head and carry.
-
-```python
-def addTwoNumbers(l1, l2):
-    dummy = curr = ListNode(0)
-    carry = 0
     while l1 or l2 or carry:
         v1 = l1.val if l1 else 0
         v2 = l2.val if l2 else 0
@@ -948,39 +135,6 @@ def addTwoNumbers(l1, l2):
 ```
 
 ---
-
-Here’s your structured and enhanced **Stack** section with code-friendly explanations and top interview patterns:
-
----
-
-### **8. Stack**
-
-#### 🔹 Stack Using List / Deque
-
-* Python Lists support `.append()` and `.pop()` for stack behavior.
-* For faster operations, `collections.deque` is preferred.
-
-```python
-from collections import deque
-stack = deque()
-stack.append(10)
-stack.pop()
-```
-
----
-
-### 🔹 Infix, Prefix, Postfix
-
-* **Infix**: `(a + b)` — human-readable
-* **Prefix**: `+ a b`
-* **Postfix**: `a b +` — easiest to evaluate using a stack.
-
-**Postfix Evaluation Example:**
-
-```python
-def eval_postfix(tokens):
-    stack = []
-    for t in tokens:
         if t.isdigit():
             stack.append(int(t))
         else:
@@ -991,109 +145,58 @@ def eval_postfix(tokens):
 ```
 
 ---
-
-### 🔹 Valid Parentheses
-
-* Use a stack to match opening brackets with closing ones.
-
-```python
-def isValid(s):
-    stack = []
-    mapping = {')': '(', '}': '{', ']': '['}
     for ch in s:
+---
+# DSA Interview-Ready Notes: Applied Leverage Style
+
+## 1. Foundations: Why DSA Matters in Interviews
+
+- **Time/Space Complexity:** Know how your code scales. Use Big O to defend efficiency. Always state best, average, and worst case. Interviewers want to see you reason about tradeoffs, not just code.
+- **Recursion vs Iteration:** Recursion is for divide-and-conquer and backtracking; iteration is for linear traversals. Always explain your base case and how you avoid stack overflow.
+- **Mental Model:** Draw recursion trees for complex recursions. Use iteration for memory efficiency when possible.
         if ch in mapping:
             top = stack.pop() if stack else '#'
             if mapping[ch] != top:
                 return False
-        else:
-            stack.append(ch)
-    return not stack
 ```
 
----
-
-### 🔹 Stock Span
 
 * For each day, find the number of days before it with a lower stock price.
-* Use a monotonic **decreasing** stack.
-
----
 
 ### 🔹 Next Greater / Smaller Element
-
-* Use a **monotonic stack** pattern.
-* Traverse **right-to-left** for Next Greater Right.
-
 ```python
 def nextGreaterElements(nums):
-    stack = []
-    res = [-1] * len(nums)
-    for i in range(len(nums)-1, -1, -1):
         while stack and stack[-1] <= nums[i]:
             stack.pop()
-        if stack:
-            res[i] = stack[-1]
-        stack.append(nums[i])
     return res
 ```
-
----
-
 ### 🆕 Min Stack
-
-* Support `getMin()` in constant time.
-* Maintain a separate stack for min values.
 
 ```python
 class MinStack:
-    def __init__(self):
-        self.stack = []
-        self.min_stack = []
 
     def push(self, val):
         self.stack.append(val)
         min_val = min(val, self.min_stack[-1] if self.min_stack else val)
-        self.min_stack.append(min_val)
-
     def pop(self):
         self.stack.pop()
-        self.min_stack.pop()
-
     def top(self):
         return self.stack[-1]
-
-    def getMin(self):
         return self.min_stack[-1]
 ```
 
----
-
 ### 🆕 Largest Rectangle in Histogram
-
-* Monotonic increasing stack.
 * Key idea: When current bar is smaller, calculate area with previous bar as height.
 
-```python
-def largestRectangleArea(heights):
     stack = []
     max_area = 0
-    heights.append(0)  # sentinel
-
     for i, h in enumerate(heights):
         while stack and heights[stack[-1]] > h:
-            height = heights[stack.pop()]
-            width = i if not stack else i - stack[-1] - 1
             max_area = max(max_area, height * width)
         stack.append(i)
-
-    return max_area
 ```
 
 ---
-
-### 🆕 Asteroid Collision
-
-* Stack-based simulation of collisions.
 * Compare left-moving with top of the stack.
 
 ```python
@@ -1101,8 +204,6 @@ def asteroidCollision(asteroids):
     stack = []
     for a in asteroids:
         while stack and a < 0 < stack[-1]:
-            if stack[-1] < -a:
-                stack.pop()
                 continue
             elif stack[-1] == -a:
                 stack.pop()
@@ -1121,16 +222,7 @@ Here’s the fully structured and enhanced **Queue** section with important patt
 
 ### **9. Queue**
 
-#### 🔹 Queue Using List / Deque
-
-* **Basic Queue**: Use `collections.deque` for O(1) enqueue/dequeue.
-
-```python
-from collections import deque
-q = deque()
-q.append(1)    # enqueue
 q.popleft()    # dequeue
-```
 
 ---
 
@@ -1162,660 +254,156 @@ class MyCircularQueue:
         return True
 
     def isEmpty(self): return self.head == -1
-    def isFull(self): return (self.tail + 1) % self.k == self.head
-```
-
----
-
-### 🔹 Priority Queue (Min/Max Heap)
-
-* Built-in: `heapq` (Python supports **min-heap** by default)
-
-```python
-import heapq
-pq = []
-heapq.heappush(pq, 3)
-heapq.heappop(pq)
-```
-
-* For Max-Heap: Push negatives: `heapq.heappush(pq, -val)`
-
----
-
-### 🔹 Deque (Double-Ended Queue)
-
-* Efficient push/pop from both ends.
-* Used in **Sliding Window**, **Palindromic checks**, etc.
-
-```python
-from collections import deque
-d = deque()
-d.append(1)         # right
-d.appendleft(2)     # left
-d.pop()
-d.popleft()
-```
-
----
-
-### 🔹 Sliding Window Maximum
-
-* Maintain a deque that stores **indices** of useful elements in the window.
-* Monotonic decreasing deque.
-
-```python
-def maxSlidingWindow(nums, k):
-    q = deque()
-    res = []
-    for i in range(len(nums)):
-        while q and q[0] <= i - k:
-            q.popleft()
-        while q and nums[q[-1]] < nums[i]:
-            q.pop()
-        q.append(i)
-        if i >= k - 1:
-            res.append(nums[q[0]])
-    return res
-```
-
----
-
-### 🆕 First Non-Repeating Character in Stream
-
-* Use a queue to maintain order, and a frequency array to track counts.
-
-```python
-from collections import deque, defaultdict
-
-def firstNonRepeating(stream):
-    q = deque()
-    freq = defaultdict(int)
-    res = []
-
-    for ch in stream:
-        freq[ch] += 1
-        q.append(ch)
-        while q and freq[q[0]] > 1:
-            q.popleft()
-        res.append(q[0] if q else '#')
-
-    return ''.join(res)
-```
-
----
-
-### 🆕 Rotten Oranges (Multi-Source BFS)
-
-* Grid-based BFS from **multiple starting points** (all rotten oranges).
-* Use queue to simulate time units (levels of BFS).
-
-```python
-from collections import deque
-
-def orangesRotting(grid):
-    rows, cols = len(grid), len(grid[0])
-    q = deque()
-    fresh = 0
-
-    for r in range(rows):
-        for c in range(cols):
-            if grid[r][c] == 2:
-                q.append((r, c, 0))
-            elif grid[r][c] == 1:
-                fresh += 1
-
-    time = 0
-    while q:
-        r, c, t = q.popleft()
-        for dr, dc in [(0,1),(1,0),(-1,0),(0,-1)]:
-            nr, nc = r+dr, c+dc
-            if 0 <= nr < rows and 0 <= nc < cols and grid[nr][nc] == 1:
-                grid[nr][nc] = 2
-                fresh -= 1
-                q.append((nr, nc, t+1))
-        time = max(time, t)
-
-    return time if fresh == 0 else -1
-```
-
----
-
-Here’s the complete and upgraded **Trees** section, structured for clarity and real-world application, including your 🆕 additions:
-
----
-
-### **10. Trees**
-
----
-
-#### 🌳 **Binary Tree Basics**
-
-* Nodes with up to 2 children.
-* **Height**: Max depth.
-* **Depth**: Distance from root to node.
-* Common representations: Pointer-based or array (for heaps).
-
----
-
-#### 🔄 **Tree Traversals**
-
-* **Inorder (LNR)**: Left → Node → Right
-* **Preorder (NLR)**: Node → Left → Right
-* **Postorder (LRN)**: Left → Right → Node
-* **Level Order**: BFS using queue.
-
----
-
-#### 🌲 **Binary Search Tree (BST)**
-
-* Left subtree < root < right subtree.
-* Fast lookup, insertion, and deletion: O(log N) (avg).
-
----
-
-#### ⚖️ **AVL Tree**
-
-* Self-balancing BST.
-* Maintains balance factor: `|height(left) - height(right)| ≤ 1`
-
----
-
-#### 📊 **Segment Tree**
-
-* For **range queries** like sum, min, max.
-* Build: O(N), Query/Update: O(log N)
-
----
-
 #### 📈 **Fenwick Tree (Binary Indexed Tree)**
 
-* Optimized structure for **prefix sums**.
-* Space-efficient alternative to Segment Tree.
-* Update: O(log N), Query: O(log N)
-
----
-
-#### 🔗 **Lowest Common Ancestor (LCA)**
-
-* Find common ancestor of two nodes.
-* Techniques:
-
-  * DFS + parent map
-  * Binary Lifting (for multiple queries)
-
----
-
-#### 📏 **Diameter of Tree**
-
-* Longest path between any two nodes in a tree.
-* Usually solved via two DFS or recursive height-based strategy.
-
----
-
-#### 🧱 **Serialize & Deserialize Tree**
-
-* Convert tree → string & back (used in databases, storage).
-* Techniques:
-
-  * BFS string
-  * Preorder with null markers
-
----
-
-### 🆕 **Vertical & Diagonal Traversals**
-
-* **Vertical Order**: Group nodes column-wise (use map with BFS).
-* **Diagonal Order**: Use modified BFS where right stays same diagonal.
-
-```python
-# Vertical Traversal (BFS)
 def verticalTraversal(root):
-    from collections import defaultdict, deque
-    q = deque([(root, 0)])
-    col_map = defaultdict(list)
-    while q:
-        node, col = q.popleft()
-        if node:
-            col_map[col].append(node.val)
-            q.append((node.left, col - 1))
-            q.append((node.right, col + 1))
-    return [col_map[x] for x in sorted(col_map)]
-```
-
----
-
-### 🆕 **Morris Inorder Traversal (O(1) Space)**
-
-* Threaded binary tree (no stack, no recursion).
-* Changes tree structure temporarily.
-
-```python
-def morrisInorder(root):
-    curr = root
-    while curr:
-        if curr.left is None:
-            print(curr.val)
-            curr = curr.right
-        else:
-            pred = curr.left
-            while pred.right and pred.right != curr:
-                pred = pred.right
-            if pred.right is None:
-                pred.right = curr
-                curr = curr.left
-            else:
-                pred.right = None
-                print(curr.val)
-                curr = curr.right
-```
-
----
-
-### 🆕 **Tree to DLL Conversion**
-
-* Convert binary tree to doubly linked list (inorder-preserved).
-* In-place, using recursion or stack.
-
-```python
-def treeToDLL(root):
-    def inorder(node):
-        nonlocal prev, head
-        if not node: return
-        inorder(node.left)
-        if prev:
-            prev.right = node
-            node.left = prev
-        else:
-            head = node
-        prev = node
-        inorder(node.right)
-    
-    prev = head = None
-    inorder(root)
-    return head
-```
-
----
-
-### 🆕 **Kth Smallest / Largest in BST**
-
-* Inorder traversal gives **sorted order**.
-* Stop at k-th node.
-
-```python
-def kthSmallest(root, k):
-    stack = []
-    while root or stack:
-        while root:
-            stack.append(root)
-            root = root.left
-        root = stack.pop()
-        k -= 1
-        if k == 0:
-            return root.val
-        root = root.right
-```
-
----
-
-
-Here’s the full breakdown of **Heaps**, including your 🆕 additions:
-
----
-
-### **11. Heaps**
-
----
-
-#### 📚 **Core Concepts**
-
-* **Heap**: A complete binary tree-based data structure.
-
-  * **Min Heap**: Parent node ≤ child nodes.
-  * **Max Heap**: Parent node ≥ child nodes.
-* Commonly implemented with arrays:
-
-  * Left Child: `2*i + 1`
-  * Right Child: `2*i + 2`
-  * Parent: `(i - 1) // 2`
-* Python’s `heapq` module → **Min Heap by default**
 
   * Use negative values for Max Heap.
-
----
-
-#### ⚙️ **Operations**
-
-* **Heapify**: Convert list into a valid heap (O(n)).
-* **Push/Pop**: O(log n).
-* **Peek (Top element)**: O(1).
-
----
-
 #### 🧠 **Applications**
 
-1. **Top K Elements**
 
-   * Use a Min Heap of size `k` to track top `k` largest/smallest.
-   * `heapq.heappushpop()` for efficiency.
-
-2. **Median in Data Stream**
-
-   * Use two heaps:
-
-     * Max Heap for left half.
-     * Min Heap for right half.
-   * Keep heaps balanced to get O(1) median.
-
----
-
-### 🆕 **Merge K Sorted Lists**
-
-* Use a Min Heap to merge k sorted linked lists/arrays efficiently.
-
-```python
-import heapq
-def mergeKLists(lists):
-    heap = []
-    for i, node in enumerate(lists):
-        if node:
-            heapq.heappush(heap, (node.val, i, node))
-    
-    dummy = tail = ListNode(0)
-    while heap:
-        val, i, node = heapq.heappop(heap)
-        tail.next = node
-        tail = node
-        if node.next:
-            heapq.heappush(heap, (node.next.val, i, node.next))
-    
-    return dummy.next
-```
-
----
-
-### 🆕 **Reorganize String using Heap**
-
-* Goal: No two adjacent characters are the same.
-* Use a Max Heap with character frequencies.
-* Greedily place the most frequent character first.
-
-```python
-from collections import Counter
-import heapq
-
-def reorganizeString(s):
-    freq = Counter(s)
-    max_heap = [(-count, char) for char, count in freq.items()]
-    heapq.heapify(max_heap)
-
-    prev = (0, "")
-    result = []
-
-    while max_heap:
-        count, char = heapq.heappop(max_heap)
-        result.append(char)
-
-        if prev[0] < 0:
-            heapq.heappush(max_heap, prev)
-        
-        prev = (count + 1, char)  # decrease count
-
-    return "".join(result) if len(result) == len(s) else ""
-```
-
----
-
-✅ **Real-World Analogy**:
-Heaps are perfect when you need quick access to the highest or lowest item — like leaderboards, priority queues in OS schedulers, or search engine auto-suggestions.
-
----
-
-
-Here’s your detailed and updated breakdown for **12. Tries**, including 🆕 additions like AutoComplete System and XOR Trie:
-
----
-
-### **12. Tries (Prefix Trees)**
-
----
-
-#### 📚 **Core Concepts**
-
-* A **Trie** is a tree-like data structure used to efficiently store and retrieve strings, especially useful for prefix-based operations.
 * Each node represents a character.
-* Root node is empty; each path from root to leaf forms a word or prefix.
-
----
-
-#### 🔨 **Basic Operations**
-
-1. **Insert**
-
-   * Add a word by traversing or creating nodes for each character.
-
-2. **Search**
-
-   * Check if a word exists in the trie.
-
-3. **Prefix Search**
-
-   * Check if any word in the trie starts with a given prefix.
-
-4. **Delete**
-
-   * Recursively delete nodes if they are no longer needed after removing a word.
-
----
-
-#### ✅ **Use Cases**
-
-* Auto-complete
-* Spell checker
-* IP routing
-* Word games like Boggle or Scrabble
-* Longest common prefix problems
-
----
-
-### 🧪 **Example: Basic Trie**
-
-```python
-class TrieNode:
     def __init__(self):
-        self.children = {}
-        self.is_end_of_word = False
-
-class Trie:
-    def __init__(self):
-        self.root = TrieNode()
-
-    def insert(self, word):
-        curr = self.root
-        for ch in word:
-            if ch not in curr.children:
-                curr.children[ch] = TrieNode()
-            curr = curr.children[ch]
-        curr.is_end_of_word = True
-
-    def search(self, word):
-        curr = self.root
-        for ch in word:
-            if ch not in curr.children:
-                return False
-            curr = curr.children[ch]
-        return curr.is_end_of_word
-
-    def startsWith(self, prefix):
-        curr = self.root
-        for ch in prefix:
-            if ch not in curr.children:
-                return False
-            curr = curr.children[ch]
-        return True
-```
-
----
-
-### 🆕 **AutoComplete System (Trie + Heap / Frequency Map)**
-
-> Input: stream of characters
-> Output: top N suggestions based on frequency and prefix
-
-* Use Trie for prefix search
-* Use HashMap to store frequency
-* Use Min Heap to sort top N suggestions
-
-**Applications**: Google Search, IDE IntelliSense, ChatGPT prompts
-
----
-
-### 🆕 **XOR Trie – Max XOR Pair**
-
-> Given a list of integers, find the maximum XOR of any two numbers.
-
-* Build a binary trie (0s and 1s).
-* Greedily try to go opposite at each bit level to maximize XOR.
-
-```python
-class TrieNode:
-    def __init__(self):
-        self.children = {}
-
 def insert(root, num):
-    node = root
-    for i in reversed(range(32)):
-        bit = (num >> i) & 1
-        if bit not in node.children:
             node.children[bit] = TrieNode()
-        node = node.children[bit]
 
-def find_max_xor(root, num):
-    node = root
-    max_xor = 0
-    for i in reversed(range(32)):
-        bit = (num >> i) & 1
-        toggled_bit = 1 - bit
-        if toggled_bit in node.children:
-            max_xor |= (1 << i)
-            node = node.children[toggled_bit]
-        else:
-            node = node.children.get(bit, TrieNode())
-    return max_xor
+    # DSA Interview-Ready Notes (Applied Leverage Style)
 
-def findMaximumXOR(nums):
-    root = TrieNode()
-    max_result = 0
-    for num in nums:
-        insert(root, num)
-        max_result = max(max_result, find_max_xor(root, num))
-    return max_result
-```
+    ---
 
----
+    ## 1. Foundations & Mental Model
+    - **Why DSA?**: Every interview tests your ability to reason about efficiency, tradeoffs, and code clarity. Mastering DSA means you can defend your approach, optimize under pressure, and recognize patterns instantly.
+    - **Complexity**: Always state time/space (Big O). Know best, average, worst case. Use real code to justify claims.
+    - **Recursion vs Iteration**: Use recursion for divide-and-conquer/backtracking; iteration for linear traversals. Draw recursion trees for clarity. Avoid stack overflow with base cases.
+    - **Pattern Recognition**: Map problems to patterns (sliding window, two pointers, etc). Combine patterns for hard problems.
 
-### ✅ Summary
+    ---
 
-| Feature             | Application                                  |
-| ------------------- | -------------------------------------------- |
-| Insert / Search     | Word storage, Spell Check                    |
-| Prefix Match        | Autocomplete, Dictionary suggestions         |
-| Delete              | Memory cleanup, Remove word                  |
-| XOR Trie            | Bit-level optimization, Maximum XOR problems |
-| AutoComplete System | Search engines, IDEs, Chat apps              |
+    ## 2. Core Data Structures & Patterns
 
----
+    ### Arrays & Strings
+    - Master: Two pointers, sliding window, prefix/suffix, pattern matching, frequency counting.
+    - Key: Optimize for O(1) space, O(n) time. Use hash maps for fast lookups.
 
+    ### Linked Lists
+    - Master: Singly/doubly/circular, insert/delete, reverse, detect cycles, merge lists.
+    - Key: Use fast/slow pointers for cycle detection. In-place reversal is a must.
 
-Here’s the detailed breakdown for **13. Graphs** with your requested topics plus the new advanced additions:
+    ### Stacks & Queues
+    - Master: Stack/queue implementation, monotonic stack, min stack, expression evaluation, BFS with queue.
+    - Key: Use stack for backtracking, queue for level-order traversal.
 
----
+    ### Hash Tables
+    - Master: Hash map/set, collision handling, frequency counting, anagrams, two-sum.
+    - Key: O(1) average for insert/search/delete. Use for deduplication and fast lookups.
 
-### **13. Graphs**
+    ### Trees
+    - Master: Traversals (inorder, preorder, postorder, level), BST ops, LCA, diameter, serialization, AVL, segment/fenwick tree.
+    - Key: Recursion for traversals, iterative for space efficiency. Know tree-to-DLL, Morris traversal.
 
----
+    ### Heaps
+    - Master: Min/max heap, heapify, top K, median finder, merge K lists, heapq in Python.
+    - Key: Use heapq for min-heap, push negatives for max-heap. Use for priority queues, streaming medians.
 
-#### 📚 **Core Concepts**
+    ### Tries
+    - Master: Insert/search/prefix, autocomplete, delete, XOR trie, autocomplete system.
+    - Key: Use for prefix search, word games, max XOR, search suggestions.
 
-* **Graph:** Collection of nodes (vertices) connected by edges.
-* Can be **Directed** or **Undirected**.
-* Can be **Weighted** or **Unweighted**.
-* Representations:
+    ### Graphs
+    - Master: BFS/DFS, cycle detection, topological sort, connected components, bipartite check, Dijkstra, Bellman-Ford, Floyd-Warshall, MST (Prim/Kruskal), Union-Find, Tarjan’s algorithm.
+    - Key: Adjacency list for sparse, matrix for dense. Use Union-Find for cycle/MST. Know path compression.
 
-  * **Adjacency Matrix:** 2D array, O(V²) space
-  * **Adjacency List:** Array/List of neighbors, O(V+E) space (preferred for sparse graphs)
+    ### Bit Manipulation
+    - Master: AND/OR/XOR/NOT, power of two, count set bits, single number, missing number, power set.
+    - Key: Use XOR for unique elements, bit tricks for optimization.
 
----
+    ### Dynamic Programming
+    - Master: Memoization, tabulation, 1D/2D DP, knapsack, LCS, LIS, edit distance, coin change, house robber.
+    - Key: Break into subproblems, cache results, build up from base cases.
 
-#### 🔨 **Basic Algorithms**
+    ### Backtracking & Greedy
+    - Master: Subsets, permutations, combinations, N-Queens, Sudoku, word search, activity selection, interval problems, greedy coin change, Huffman coding.
+    - Key: Use backtracking for exhaustive search, greedy for local optimal.
 
-* **BFS (Breadth-First Search)**
+    ---
 
-  * Level order traversal of graph.
-  * Finds shortest path in unweighted graphs.
+    ## 3. Execution: Interview Patterns & Templates
 
-* **DFS (Depth-First Search)**
+    - **Sliding Window**: Fixed/variable window, max/min subarray, substring problems.
+    - **Two Pointers**: Opposite/same direction, fast/slow, palindrome, pair sum.
+    - **Monotonic Stack/Queue**: Next greater/smaller, sliding window max, histogram area.
+    - **BFS/DFS**: Level order, shortest path, connected components, multi-source BFS.
+    - **Heap/Priority Queue**: Top K, median, merge lists, scheduling.
+    - **Trie**: Prefix search, autocomplete, max XOR.
+    - **Union-Find**: Connected components, cycle detection, MST.
+    - **Bit Tricks**: Power of two, set bits, XOR for single number.
+    - **DP**: 1D/2D, knapsack, LCS, LIS, edit distance, coin change.
+    - **Backtracking**: Subsets, permutations, N-Queens, Sudoku.
 
-  * Explores as far as possible along each branch before backtracking.
-  * Used for cycle detection, connectivity.
+    ---
 
-* **Topological Sort**
+    ## 4. Interview Defense: How to Stand Out
 
-  * Linear ordering of vertices for Directed Acyclic Graphs (DAGs).
-  * Uses DFS or Kahn’s algorithm (BFS).
+    - **State Complexity**: Always. Justify with code or table.
+    - **Draw Diagrams**: Recursion trees, pointer movement, graph traversal.
+    - **Explain Tradeoffs**: Time vs space, brute force vs optimized, recursion vs iteration.
+    - **Edge Cases**: List and handle them. Null, empty, single, duplicates, sorted, unsorted.
+    - **Testing**: Walk through with examples. Trace code for correctness.
+    - **Optimize**: Start brute force, then improve. Show thought process.
+    - **Communicate**: Think aloud, ask clarifying questions, explain choices.
 
-* **Cycle Detection**
+    ---
 
-  * Undirected: DFS with parent check.
-  * Directed: DFS with recursion stack.
+    ## 5. Practice & Mastery Checklist
 
-* **Connected Components**
+    - [ ] Arrays/Strings: ___/100
+    - [ ] Linked Lists: ___/50
+    - [ ] Trees: ___/50
+    - [ ] Graphs: ___/50
+    - [ ] DP: ___/50
+    - [ ] Backtracking: ___/30
+    - [ ] Greedy: ___/20
+    - [ ] Bit Manipulation: ___/20
+    - [ ] Heaps/Tries: ___/20
+    - [ ] System Design: ___/10
 
-  * Number of disconnected subgraphs.
-  * Use DFS/BFS on all nodes.
+    **Daily**: Review concepts, solve 2-3 problems, reflect on patterns.
+    **Weekly**: Complete 1 major topic, review weak areas, participate in contests.
+    **Monthly**: Master 3-4 topics, build projects, complete problem lists.
 
-* **Bipartite Check**
+    ---
 
-  * Graph coloring using 2 colors.
-  * BFS/DFS to check if graph is 2-colorable.
+    ## 6. Capstone Projects & Real-World
 
----
+    - **LRU Cache**: Doubly linked list + hash map.
+    - **Graph Pathfinder**: BFS/DFS, Dijkstra.
+    - **Tree Visualizer**: Traversals, recursion.
+    - **Algorithm Visualizer**: Patterns, step-by-step.
+    - **Competitive Programming**: Timed practice, code quality.
+    - **GitHub Portfolio**: Clean, well-documented code.
 
-#### 🧮 **Shortest Paths**
+    ---
 
-* **Dijkstra’s Algorithm**
+    ## 7. Rapid Recall (Turbo Notes)
+    - Arrays: Two pointers, sliding window, hash map.
+    - Linked List: Fast/slow, reverse, merge.
+    - Stack/Queue: Monotonic, min stack, BFS.
+    - Tree: Traversals, BST, LCA, diameter.
+    - Heap: Top K, median, merge lists.
+    - Trie: Prefix, autocomplete, max XOR.
+    - Graph: BFS/DFS, Dijkstra, MST, Union-Find.
+    - Bit: XOR, set bits, power of two.
+    - DP: Memo, tab, knapsack, LCS, LIS.
+    - Backtrack: Subsets, perms, N-Queens.
 
-  * Single source shortest path for graphs with non-negative weights.
-  * Uses min-priority queue (heap).
+    ---
 
-* **Bellman-Ford Algorithm**
-
-  * Handles graphs with negative weights.
-  * Detects negative weight cycles.
-
-* **Floyd-Warshall Algorithm**
-
-  * All pairs shortest path.
-  * Uses dynamic programming, O(V³) time.
-
----
-
-#### 🌳 **Minimum Spanning Tree (MST)**
-
-* **Prim’s Algorithm**
-
-  * Greedy MST algorithm starting from any node.
-  * Uses min-heap to pick edges with minimum weight.
-
-* **Kruskal’s Algorithm**
-
-  * Sort edges by weight, add edges if they don’t form a cycle.
-  * Uses **Union-Find** to detect cycles.
-
----
-
-#### 🔗 **Disjoint Set Union (Union-Find)**
-
+    **Interview mantra:**
+    1. Map problem to pattern.
+    2. State complexity.
+    3. Draw/trace for clarity.
+    4. Defend tradeoffs.
+    5. Communicate every step.
 * Data structure to efficiently perform union and find operations.
 * Optimizations:
 
